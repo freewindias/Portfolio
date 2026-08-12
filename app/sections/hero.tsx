@@ -127,7 +127,7 @@ const HeroSection = ({ heroData }: { heroData: any }) => {
                     <span className="flex items-center gap-3 bg-primary hover:bg-[linear-gradient(96.09deg,#9282F8_12.17%,#F3CA4D_90.71%)] py-2.5 px-5 rounded-full transition-colors">
                       <FiDownload size={28} className="text-white" />
                       <span className="text-sm sm:text-base font-semibold text-white">
-                        Resume
+                        Resume!
                       </span>
                     </span>
                   </Link>
